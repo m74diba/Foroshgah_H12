@@ -1,0 +1,527 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="14.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{E8FD7C1A-BAFC-4D79-90AF-8262165FD2C1}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>Foroshgah</RootNamespace>
+    <AssemblyName>Hukart</AssemblyName>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <TargetFrameworkProfile />
+    <PublishUrl>C:\Users\diba.m\Documents\Adobe\</PublishUrl>
+    <Install>true</Install>
+    <InstallFrom>Disk</InstallFrom>
+    <UpdateEnabled>false</UpdateEnabled>
+    <UpdateMode>Foreground</UpdateMode>
+    <UpdateInterval>7</UpdateInterval>
+    <UpdateIntervalUnits>Days</UpdateIntervalUnits>
+    <UpdatePeriodically>false</UpdatePeriodically>
+    <UpdateRequired>false</UpdateRequired>
+    <MapFileExtensions>true</MapFileExtensions>
+    <ApplicationRevision>9</ApplicationRevision>
+    <ApplicationVersion>1.0.0.%2a</ApplicationVersion>
+    <IsWebBootstrapper>false</IsWebBootstrapper>
+    <UseApplicationTrust>false</UseApplicationTrust>
+    <PublishWizardCompleted>true</PublishWizardCompleted>
+    <BootstrapperEnabled>true</BootstrapperEnabled>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ApplicationIcon>1.ico</ApplicationIcon>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ManifestCertificateThumbprint>DDF899F07004F2EE7E79F0F7A216773E251975CC</ManifestCertificateThumbprint>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ManifestKeyFile>Foroshgah_TemporaryKey.pfx</ManifestKeyFile>
+  </PropertyGroup>
+  <PropertyGroup>
+    <GenerateManifests>true</GenerateManifests>
+  </PropertyGroup>
+  <PropertyGroup>
+    <TargetZone>LocalIntranet</TargetZone>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ApplicationManifest>Properties\app.manifest</ApplicationManifest>
+  </PropertyGroup>
+  <PropertyGroup>
+    <SignManifests>true</SignManifests>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="DevComponents.DotNetBar2, Version=14.1.0.0, Culture=neutral, PublicKeyToken=7eb7c3a35b91de04, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>C:\Program Files (x86)\DotNetBar for Windows Forms\DevComponents.DotNetBar2.dll</HintPath>
+    </Reference>
+    <Reference Include="DevComponents.TreeGX, Version=14.1.0.0, Culture=neutral, PublicKeyToken=055db68f670cfeab, processorArchitecture=MSIL" />
+    <Reference Include="DSBarCode">
+      <HintPath>C:\Users\Vahid\Desktop\DSBarCode.dll</HintPath>
+    </Reference>
+    <Reference Include="hm_farsicalendar, Version=1.0.2016.22010, Culture=neutral">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>bin\Debug\hm_farsicalendar.dll</HintPath>
+    </Reference>
+    <Reference Include="PresentationCore" />
+    <Reference Include="PresentationFramework" />
+    <Reference Include="Stimulsoft.Base, Version=2010.1.700.0, Culture=neutral, PublicKeyToken=ebe6666cba19647a, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>C:\Users\Vahid\Desktop\sti DLL\Stimulsoft.Base.dll</HintPath>
+    </Reference>
+    <Reference Include="Stimulsoft.Controls, Version=2010.1.700.0, Culture=neutral, PublicKeyToken=ebe6666cba19647a, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>C:\Users\Vahid\Desktop\sti DLL\Stimulsoft.Controls.dll</HintPath>
+    </Reference>
+    <Reference Include="Stimulsoft.Controls.Win, Version=2010.1.700.0, Culture=neutral, PublicKeyToken=ebe6666cba19647a, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>C:\Users\Vahid\Desktop\sti DLL\Stimulsoft.Controls.Win.dll</HintPath>
+    </Reference>
+    <Reference Include="Stimulsoft.Editor, Version=2010.1.700.0, Culture=neutral, PublicKeyToken=ebe6666cba19647a, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>C:\Users\Vahid\Desktop\sti DLL\Stimulsoft.Editor.dll</HintPath>
+    </Reference>
+    <Reference Include="Stimulsoft.Report, Version=2010.1.700.0, Culture=neutral, PublicKeyToken=ebe6666cba19647a, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>C:\Users\Vahid\Desktop\sti DLL\Stimulsoft.Report.dll</HintPath>
+    </Reference>
+    <Reference Include="Stimulsoft.Report.Check, Version=2010.1.700.0, Culture=neutral, PublicKeyToken=ebe6666cba19647a, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>C:\Users\Vahid\Desktop\sti DLL\Stimulsoft.Report.Check.dll</HintPath>
+    </Reference>
+    <Reference Include="Stimulsoft.Report.Design, Version=2010.1.700.0, Culture=neutral, PublicKeyToken=ebe6666cba19647a, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>C:\Users\Vahid\Desktop\sti DLL\Stimulsoft.Report.Design.dll</HintPath>
+    </Reference>
+    <Reference Include="Stimulsoft.Report.Win, Version=2010.1.700.0, Culture=neutral, PublicKeyToken=ebe6666cba19647a, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>C:\Users\Vahid\Desktop\sti DLL\Stimulsoft.Report.Win.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Design" />
+    <Reference Include="System.Drawing.Design" />
+    <Reference Include="System.EnterpriseServices">
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="System.Xaml" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+    <Reference Include="Tulpep.NotificationWindow, Version=1.1.38.0, Culture=neutral, processorArchitecture=MSIL">
+      <HintPath>..\packages\Tulpep.NotificationWindow.1.1.38\lib\net40\Tulpep.NotificationWindow.dll</HintPath>
+    </Reference>
+    <Reference Include="UIAutomationProvider" />
+    <Reference Include="VistaClockPersian">
+      <HintPath>C:\Users\Vahid\Desktop\VistaClockPersian.dll</HintPath>
+    </Reference>
+    <Reference Include="WindowsBase" />
+    <Reference Include="WindowsFormsIntegration" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="AccessLevel.cs" />
+    <Compile Include="BackUp.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="BackUp.Designer.cs">
+      <DependentUpon>BackUp.cs</DependentUpon>
+    </Compile>
+    <Compile Include="con1.cs" />
+    <Compile Include="frmBackFroosh.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmBackFroosh.Designer.cs">
+      <DependentUpon>frmBackFroosh.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmBackKharid.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmBackKharid.Designer.cs">
+      <DependentUpon>frmBackKharid.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmCHKD.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmCHKD.Designer.cs">
+      <DependentUpon>frmCHKD.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmCHKP.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmCHKP.Designer.cs">
+      <DependentUpon>frmCHKP.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmContact.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmContact.Designer.cs">
+      <DependentUpon>frmContact.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmDaryaft.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmDaryaft.Designer.cs">
+      <DependentUpon>frmDaryaft.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmFroosh.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmFroosh.Designer.cs">
+      <DependentUpon>frmFroosh.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmFrooshEdit.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmFrooshEdit.Designer.cs">
+      <DependentUpon>frmFrooshEdit.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmGroup.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmGroup.Designer.cs">
+      <DependentUpon>frmGroup.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmInfo.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmInfo.Designer.cs">
+      <DependentUpon>frmInfo.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmKala.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmKala.Designer.cs">
+      <DependentUpon>frmKala.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmKambood.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmKambood.Designer.cs">
+      <DependentUpon>frmKambood.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmKharid.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmKharid.Designer.cs">
+      <DependentUpon>frmKharid.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmKharidEdit1.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmKharidEdit1.Designer.cs">
+      <DependentUpon>frmKharidEdit1.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmListCHKD.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmListCHKD.Designer.cs">
+      <DependentUpon>frmListCHKD.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmListCHKP.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmListCHKP.Designer.cs">
+      <DependentUpon>frmListCHKP.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmListDaryaft.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmListDaryaft.Designer.cs">
+      <DependentUpon>frmListDaryaft.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmListFroosh.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmListFroosh.Designer.cs">
+      <DependentUpon>frmListFroosh.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmListKala.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmListKala.Designer.cs">
+      <DependentUpon>frmListKala.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmListKharid.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmListKharid.Designer.cs">
+      <DependentUpon>frmListKharid.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmListMoshtari.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmListMoshtari.Designer.cs">
+      <DependentUpon>frmListMoshtari.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmListPardakht.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmListPardakht.Designer.cs">
+      <DependentUpon>frmListPardakht.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmLogin.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmLogin.Designer.cs">
+      <DependentUpon>frmLogin.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmMoshtari.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmMoshtari.Designer.cs">
+      <DependentUpon>frmMoshtari.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmOrder.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmOrder.Designer.cs">
+      <DependentUpon>frmOrder.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmOrderList.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmOrderList.Designer.cs">
+      <DependentUpon>frmOrderList.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmOrderSend.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmOrderSend.Designer.cs">
+      <DependentUpon>frmOrderSend.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmPardakht.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmPardakht.Designer.cs">
+      <DependentUpon>frmPardakht.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmSood.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmSood.Designer.cs">
+      <DependentUpon>frmSood.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmUser.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmUser.Designer.cs">
+      <DependentUpon>frmUser.cs</DependentUpon>
+    </Compile>
+    <Compile Include="IdClass.cs" />
+    <Compile Include="login.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="login.Designer.cs">
+      <DependentUpon>login.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Menu.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Menu.Designer.cs">
+      <DependentUpon>Menu.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="RecoveryPassword.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="RecoveryPassword.Designer.cs">
+      <DependentUpon>RecoveryPassword.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Restore.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Restore.Designer.cs">
+      <DependentUpon>Restore.cs</DependentUpon>
+    </Compile>
+    <EmbeddedResource Include="BackUp.resx">
+      <DependentUpon>BackUp.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmBackFroosh.resx">
+      <DependentUpon>frmBackFroosh.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmBackKharid.resx">
+      <DependentUpon>frmBackKharid.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmCHKD.resx">
+      <DependentUpon>frmCHKD.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmCHKP.resx">
+      <DependentUpon>frmCHKP.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmContact.resx">
+      <DependentUpon>frmContact.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmDaryaft.resx">
+      <DependentUpon>frmDaryaft.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmFroosh.resx">
+      <DependentUpon>frmFroosh.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmFrooshEdit.resx">
+      <DependentUpon>frmFrooshEdit.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmGroup.resx">
+      <DependentUpon>frmGroup.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmInfo.resx">
+      <DependentUpon>frmInfo.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmKala.resx">
+      <DependentUpon>frmKala.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmKambood.resx">
+      <DependentUpon>frmKambood.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmKharid.resx">
+      <DependentUpon>frmKharid.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmKharidEdit1.resx">
+      <DependentUpon>frmKharidEdit1.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmListCHKD.resx">
+      <DependentUpon>frmListCHKD.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmListCHKP.resx">
+      <DependentUpon>frmListCHKP.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmListDaryaft.resx">
+      <DependentUpon>frmListDaryaft.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmListFroosh.resx">
+      <DependentUpon>frmListFroosh.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmListKala.resx">
+      <DependentUpon>frmListKala.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmListKharid.resx">
+      <DependentUpon>frmListKharid.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmListMoshtari.resx">
+      <DependentUpon>frmListMoshtari.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmListPardakht.resx">
+      <DependentUpon>frmListPardakht.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmLogin.resx">
+      <DependentUpon>frmLogin.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmMoshtari.resx">
+      <DependentUpon>frmMoshtari.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmOrder.resx">
+      <DependentUpon>frmOrder.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmOrderList.resx">
+      <DependentUpon>frmOrderList.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmOrderSend.resx">
+      <DependentUpon>frmOrderSend.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmPardakht.resx">
+      <DependentUpon>frmPardakht.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmSood.resx">
+      <DependentUpon>frmSood.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmUser.resx">
+      <DependentUpon>frmUser.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="login.resx">
+      <DependentUpon>login.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Menu.resx">
+      <DependentUpon>Menu.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <EmbeddedResource Include="RecoveryPassword.resx">
+      <DependentUpon>RecoveryPassword.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Restore.resx">
+      <DependentUpon>Restore.cs</DependentUpon>
+    </EmbeddedResource>
+    <None Include="app.config" />
+    <None Include="Foroshgah_TemporaryKey.pfx" />
+    <None Include="packages.config" />
+    <None Include="Properties\app.manifest" />
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="bin\Debug\curtain_PNG10.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\TheatreOpen.ico" />
+    <None Include="Resources\notification.png" />
+    <None Include="Resources\logo3.png" />
+    <None Include="Resources\logo3 %282%29.png" />
+    <None Include="Resources\لوگو گارانتی.png" />
+    <None Include="Resources\fixer 1.jpg" />
+    <None Include="Resources\color.jpg" />
+    <Content Include="1.ico" />
+    <Content Include="Saviourmachine-Chat-Shopping.ico" />
+    <Content Include="TheatreOpen.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <BootstrapperPackage Include=".NETFramework,Version=v4.8">
+      <Visible>False</Visible>
+      <ProductName>Microsoft .NET Framework 4.8 %28x86 and x64%29</ProductName>
+      <Install>true</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Net.Framework.3.5.SP1">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 3.5 SP1</ProductName>
+      <Install>false</Install>
+    </BootstrapperPackage>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>
